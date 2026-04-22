@@ -1,0 +1,89 @@
+# Claude.md - User-specific guidance (not for public repository)
+CLAUDE.md
+
+# macOS-specific files
+.DS_Store
+.AppleDouble
+.LSOverride
+*.swp
+*.swo
+*~
+.Icon
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Environment variables and secrets
+.env
+.env.local
+.env.*.local
+*.pem
+*.key
+*.pub
+
+# IDE and editor specific files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.sublime-project
+.sublime-workspace
+.project
+.pydevproject
+.settings/
+.classpath
+.c9/
+*.launch
+.tern-port
+
+# Node/npm (if any dependencies added)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Python (if any Python scripts added)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# OS temp files
+.tmp/
+tmp/
+*.tmp
+
+# IDE workspace settings
+.workspace
+.gradle
+.mvn
+target/
+.settings
+*.iml
+
+# Backup files
+*.bak
+*.backup
+*~
+*.swp
